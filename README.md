@@ -2,6 +2,8 @@
 
 A one-page, award-style web experience that sells a **plain red brick** as an ultra-premium luxury product. Built for a frontend design competition, it turns the most ordinary object imaginable into something you inexplicably *want* — through cinematic art direction, an interactive 3D hero, buttery smooth-scroll storytelling, and a genuinely fun mini-game.
 
+### 🔗 [**View the Live Demo →**](https://the-brick-dynamic-landing-page.vercel.app/)
+
 > **Concept:** treat a brick with the exact reverence a Swiss watchmaker gives a movement. The humour and the desire both come from total sincerity.
 
 ![Hero](./screenshots/01-hero.png)
@@ -110,6 +112,6 @@ screenshots/        # preview images
 
 ## 👤 Author
 
-Designed & built by **[your name]**.
+Designed & built by **Naimul Hasan**.
 
-*Feel free to replace this line with your name and links before publishing.*
+🔗 **Live site:** https://the-brick-dynamic-landing-page.vercel.app/
