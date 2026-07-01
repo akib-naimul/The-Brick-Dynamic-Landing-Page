@@ -1,0 +1,21 @@
+.manifesto {
+  padding-block: clamp(7rem, 16vh, 14rem);
+  display: flex;
+  align-items: center;
+}
+.kicker {
+  margin-bottom: 2rem;
+}
+.statement {
+  font-size: clamp(2.2rem, 7vw, 6rem);
+  line-height: 1.04;
+  max-width: 16ch;
+  font-weight: 300;
+}
+.word {
+  display: inline-block;
+  font-style: italic;
+}
+.word:nth-child(3n) {
+  color: var(--terracotta);
+}

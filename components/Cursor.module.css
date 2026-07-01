@@ -1,0 +1,50 @@
+.hideNative,
+.hideNative * {
+  cursor: none !important;
+}
+
+.dot,
+.ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10000;
+  pointer-events: none;
+  border-radius: 50%;
+  will-change: transform;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background: var(--ember);
+  mix-blend-mode: difference;
+}
+
+.ring {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(242, 233, 221, 0.55);
+  transition: width 0.3s var(--ease-out), height 0.3s var(--ease-out),
+    background 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+}
+
+.grow {
+  width: 64px;
+  height: 64px;
+  background: rgba(224, 112, 58, 0.12);
+  border-color: var(--ember);
+}
+
+.press {
+  width: 26px;
+  height: 26px;
+}
+
+/* hide custom cursor on touch devices (no hover) */
+@media (pointer: coarse) {
+  .dot,
+  .ring {
+    display: none;
+  }
+}
